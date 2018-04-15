@@ -40,24 +40,12 @@ When parsing an expression and two operators have a same precedence, then argume
 A duration is a `number` followed by a `timeunit`.
 
 # TimeUnit
-| Format       | Description
-|--------------|------------
-| days         | The TimeUnit for days
-| d            | The TimeUnit for days
-| hours        | The TimeUnit for hours
-| h            | The TimeUnit for hours
-| minutes      | The TimeUnit for minutes
-| min          | The TimeUnit for minutes
-| m            | The TimeUnit for minutes
-| seconds      | The TimeUnit for seconds
-| sec          | The TimeUnit for seconds
-| s            | The TimeUnit for seconds
-| milliseconds | The TimeUnit for milliseconds
-| millis       | The TimeUnit for milliseconds
-| ms           | The TimeUnit for milliseconds
-| microseconds | The TimeUnit for microseconds
-| micros       | The TimeUnit for microseconds
-| µs           | The TimeUnit for microseconds
-| nanoseconds  | The TimeUnit for nanoseconds
-| nanos        | The TimeUnit for nanoseconds
-| ns           | The TimeUnit for nanoseconds
+Format       | Alternative 1 | Alternative 2 | Description
+-------------|---------------|---------------|------------
+days         |               | d             | The TimeUnit for days
+hours        |               | h             | The TimeUnit for hours
+minutes      | min           | m             | The TimeUnit for minutes
+seconds      | sec           | s             | The TimeUnit for seconds
+milliseconds | millis        | ms            | The TimeUnit for milliseconds
+microseconds | micros        | µs            | The TimeUnit for microseconds
+nanoseconds  | nanos         | ns            | The TimeUnit for nanoseconds
