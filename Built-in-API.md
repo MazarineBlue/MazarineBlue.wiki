@@ -178,11 +178,12 @@ Returns    | true if the expression evaluates to false or else false
 # Events
 ## Other
 
-Event                     | Description
---------------------------|------------
-CallFileSystemMethodEvent | Request a the specified method to be invoked on a FileSystem object
-CreateFeedExecutorEvent   | Request the creation of a new FeedExecutor
-SetFileSystemEvent        | Set the argument as FileSystem to use
+Event                               | Description
+------------------------------------|------------
+CallFileSystemMethodEvent           | Request a the specified method to be invoked on a FileSystem object
+CreateFeedExecutorEvent             | Request the creation of a new FeedExecutor
+IsAbleToProcessInstructionLineEvent | Prevents the LibraryRegistry from throwing an InstructionNotFoundException
+SetFileSystemEvent                  | Set the argument as FileSystem to use
 
 ## Variable store
 
