@@ -1,16 +1,22 @@
-# Recording Events
-
-When you want to record instructions so that you can replay them at a later date, then you can use the `RecorderLink`. The link waits for a event of a specified type to remove it self from the interpreter. At this time you can get the events recorded.
+# Skipping Events
+When you need to skip instructions, so that you can perform some conditionally, then you can use the `SkipEventsSubscriber`. The subscriber waits for a event of a specified type to remove it self from the interpreter.
 
 ```
-RecorderLink link = new RecorderLink(invoker, e -> stopCondition(e));
-invoker.addLink(link);
+SkipEventsSubscriber skipEvents = new SkipEventsSubscriber(invoker, stopCondition);
+invoker.addLink(subscriber);
+```
+
+# Recording Events
+When you want to record instructions, so that you can replay them at a later date, then you can use the `RecorderSubscriber`. The subscriber waits for a event of a specified type to remove it self from the interpreter. At this time you can get the events recorded.
+
+```
+RecorderSubscriber subscriber = new RecorderSubscriber(invoker, e -> stopCondition(e));
+invoker.addLink(subscriber);
 ...
-List<Event> events = link.recording();
+List<Event> events = subscriber.recording();
 ```
 
 # Procedures
-
 When you want to group instructions and name the group so that they can be understand on a higher level, then you can the `ProcedureLink`.
 
 ```
