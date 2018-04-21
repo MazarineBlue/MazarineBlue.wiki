@@ -1,6 +1,4 @@
-A variable is a named storage.
-
-A variable name can be composed of letters, digits, white-spaces and the underscore character. The first character must be a letter or underscore. The variable name is case-sensitive.
+A variable is a named storage. A variable name can be composed of letters, digits, white-spaces and the underscore character. The first character must be a letter or underscore. The variable name is case-sensitive.
 
 Variables exist within a scope. 
 Variables that are declared outside of a function are available as global variables.
@@ -12,5 +10,3 @@ The short format is `$variable_name` and the long format is `${variable name}`.
 MazarineBlue replaces the variable with the content before the instruction is called.
 Second, variables used without this format by instructions or algorithms.
 See for examples, the instruction [[evaluate expression|Built-in-API#evaluate-expression]] and [[Expressions]]. Finally, for those feeds that support it, variables can used with the events `GetVariableEvent` and `SetVariableEvent`
-
-## Conversion
