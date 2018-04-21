@@ -17,10 +17,10 @@
 * [[Conventions]]
 
 **User guide (new)**
-* [[Variables]]
 * [[Data types]]
-* [[Instructions]]
 * [[Functions]]
+* [[Instructions]]
+* [[Variables]]
 
 **Programming Interface**
 * [[Built-in API]]
