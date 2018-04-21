@@ -17,8 +17,8 @@
 * [[Conventions]]
 
 **User guide (new)**
-* [[Data types]]
 * [[Variables]]
+* [[Data types]]
 * [[Instructions]]
 * [[Functions]]
 
