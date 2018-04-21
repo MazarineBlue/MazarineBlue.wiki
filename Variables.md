@@ -1,4 +1,3 @@
-# Variables
 A variable is a named storage. Variables can be set with the [[Set|Built-in-API#set]] instruction.
 
 A variable name can be composed of letters, digits, white-spaces and the underscore character. The first character must be a letter or underscore. The variable name is case-sensitive.
