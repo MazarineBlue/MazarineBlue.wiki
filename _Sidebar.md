@@ -7,7 +7,7 @@
 
 **User guide (old)**
 * [[Running MazarineBlue (old)]]
-* [[Writing scripts]]
+* [[Writing scripts (old)]]
 * [[Regular expressions]]
 
 **Getting started**
