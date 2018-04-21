@@ -14,6 +14,7 @@
 **User guide (new)**
 * [[Page01]]
 * [[Data types]]
+* [[Expressions]]
 * [[Functions]]
 * [[Variables]]
 
