@@ -8,7 +8,7 @@ A function can be called by using the function name as an keyword.
 Arguments can be supplied after the use of the keyword.
 A parameter is set to `null`, if no argument was supplied for it.
 
-In the example blow, a nested instruction is used to set a variable with the result of a function.
+In the example blow, function is used in a nested way, as indicated by the equals sign (=), to set a variable with the result of the function `foo`.
 First, the function `foo` is called.
 The first and second arguments are respectively "bar" and `null`.
 The function `foo` return the value "bar" and ignores the second argument.
