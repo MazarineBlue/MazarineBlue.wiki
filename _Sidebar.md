@@ -9,13 +9,13 @@
 **User guide (old)**
 * [[Running MazarineBlue]]
 * [[Writing scripts]]
+* [[Regular expressions]]
 
 **User guide (new)**
 * [[Page01]]
 * [[Data types]]
 * [[Functions]]
 * [[Variables]]
-* [[Regular expressions]]
 
 **Programming Interface**
 * [[Built-in API]]
