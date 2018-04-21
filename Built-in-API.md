@@ -14,9 +14,12 @@ Instruction                                 | Description
 [Comment](#comment)                         | A comment line, not to be processed
 [Expression is true](#expression-is-true)   | Evaluates an expression and test if the outcome is true
 [Expression is false](#expression-is-false) | Evaluates an expression and test if the outcome is false
+[End function](#end-function)               | End a function definition
+[Function](#function)                       | Start a function definition
 [Import feed](#import-feed)                 | Imports instruction lines from the specified feed
 [Import sheet](#import-sheet)               | Imports instruction lines from the specified sheet
 [Import library](#import-library)           | Register a library for use
+[Reurn](#return)                            | Exports a value out of the scope of the function
 [Set](#set)                                 | Set a value to a variable
 [Set global](#set-global)                   | Set a value to a global variable
 
@@ -175,9 +178,45 @@ Parameters | 1
 1          | An expression
 Returns    | true if the expression evaluates to false or else false
 
+# Functions
+## Function
+```
+Function | foo | arg1 | arg2 | ...
+```
+Start a function definition.
+
+Subject    | Description
+-----------|------------
+Parameters | 1+
+1          | Function name
+2          | First parameter name
+3          | Second parameter name
+...        | Remaining parameter names
+
+## Return
+```
+Return | <value>
+```
+Exports a value out of the scope of the function.
+The remainder of the function instructions are skipped.
+
+Subject    | Description
+-----------|------------
+Parameters | 0-1
+1          | Value to return
+
+## End function
+```
+End function
+```
+End a function definition.
+
+Subject    | Description
+-----------|------------
+Parameters | 0
+
 # Events
 ## Other
-
 Event                               | Description
 ------------------------------------|------------
 CallFileSystemMethodEvent           | Request a the specified method to be invoked on a FileSystem object
@@ -186,7 +225,6 @@ IsAbleToProcessInstructionLineEvent | Prevents the LibraryRegistry from throwing
 SetFileSystemEvent                  | Set the argument as FileSystem to use
 
 ## Variable store
-
 Event                       | Description
 ----------------------------|------------
 GetVariableEvent            | Fetches a variable from the most recent scope or specified scope
