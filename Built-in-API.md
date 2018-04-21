@@ -12,6 +12,7 @@ Instruction                                 | Description
 [Call feed](#call-feed)                     | Calls the specified feed, similar to a call to a function
 [Call sheet](#call-sheet)                   | Calls the specified sheet, similar to a call to a function
 [Comment](#comment)                         | A comment line, not to be processed
+[Evaluate expression](#evaluate-expression) | Evaluates an expression
 [Expression is true](#expression-is-true)   | Evaluates an expression and test if the outcome is true
 [Expression is false](#expression-is-false) | Evaluates an expression and test if the outcome is false
 [End function](#end-function)               | End a function definition
@@ -154,6 +155,18 @@ Parameters | 2
 2          | The variable (new) value
 
 ## Expressions
+### Evaluate expression
+```
+Evaluate expression | <expression>
+```
+Evaluates an expression.
+
+Subject    | Description
+-----------|------------
+Parameters | 1
+1          | An expression
+Returns    | The result
+
 ### Expression is true
 ```
 Expression is true | <expression with boolean outcome>
@@ -164,7 +177,7 @@ Subject    | Description
 -----------|------------
 Parameters | 1
 1          | An expression
-Returns    | true if the expression evaluates to true or else false
+Returns    | `True` if the expression evaluates to `true` and returns `false` otherwise
 
 ### Expression is false
 ```
@@ -176,7 +189,7 @@ Subject    | Description
 -----------|------------
 Parameters | 1
 1          | An expression
-Returns    | true if the expression evaluates to false or else false
+Returns    | `True` if the expression evaluates to `false` and returns `false` otherwise
 
 # Functions
 ## Function
