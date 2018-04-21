@@ -12,8 +12,7 @@ The short format is `$variable_name` and the long format is `${variable name}`.
 MazarineBlue replaces the variable with the content before the instruction is called.
 Second, variables used without this format by instructions or algorithms.
 
-[Built-in-API#evaluate expression]
-[[Built-in-API#evaluate-expression]]
+[[Built-in-API#evaluate-expression|Evaluate expression]]
 An example of an instruction that uses a variable without this format is [[Built-in-API#evaluate-expression]] and an example of an algorithm that uses a variable 
 
  use of a variable can be 
