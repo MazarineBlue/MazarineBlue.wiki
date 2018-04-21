@@ -11,7 +11,7 @@ First, the generic way of using a variable is by marking a name as an variable b
 The short format is `$variable_name` and the long format is `${variable name}`.
 Second, variables used by instructions or algorithms.
 
-[[Awaitility-API#evaluate-expression]]
+[[./Awaitility-API#evaluate-expression]]
 
  use of a variable can be 
 Variables are parsed.
