@@ -18,9 +18,9 @@
 
 **User guide (new)**
 * [[Data types]]
-* [[Functions]]
-* [[Instructions]]
 * [[Variables]]
+* [[Instructions]]
+* [[Functions]]
 
 **Programming Interface**
 * [[Built-in API]]
