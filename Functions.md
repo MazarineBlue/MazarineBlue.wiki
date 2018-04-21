@@ -9,7 +9,7 @@ Keyword      | Argument 1  | Argument 2 | Argument 3 | ...
 Function     | foo         | arg1       | arg2       | ...
 Return       | $arg1       |            |            |
 End function |             |            |            |
-             |             |            |            |
+|            |             |            |            |
 Set          | \<variable> | =foo       | bar        |
 
 A function can be called by using the function name as an keyword. 
