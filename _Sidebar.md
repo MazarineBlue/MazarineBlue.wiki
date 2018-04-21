@@ -13,7 +13,6 @@
 
 **User guide (new)**
 * [[Data types]]
-* [[Expressions]]
 * [[Functions]]
 * [[Instructions]]
 * [[Variables]]
