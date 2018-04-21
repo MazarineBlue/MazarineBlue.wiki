@@ -14,6 +14,4 @@ Second, variables used without this format by instructions or algorithms.
 See for examples, the instruction [[evaluate expression|Built-in-API#evaluate-expression]] and [[Expressions]].
 
 
-## Global/Local variables
-## Parsing (long/short) format
 ## Conversion
