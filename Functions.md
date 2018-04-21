@@ -1,3 +1,4 @@
+A function is a sequence of instructions grouped together under a name.
 A function is defined with the `Function` instruction, followed by a body and the block ended with the `End function` instruction.
 The `Function` keyword is followed by the function name and optionally the parameter names.
 Within the scope of the function, the parameters are available in the same way as variables.
