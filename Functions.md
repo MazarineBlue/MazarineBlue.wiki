@@ -1,9 +1,22 @@
+# Functions
+A function is defined with the `Function` instruction, followed by a body and the block ended with the `End function` instruction.
+The `Function` keyword can be followed by parameter names.
+Within the scope of the function, the variables are accessible using the parameter value.
+A function can return a single value though the use of the `Return` instruction and an argument.
+When the `Return` instruction is called, then the remainder of the function body is skipped.
+
+Keyword      | Argument 1 | Argument 2 | Argument 3 |...
+-------------|------------|------------|------------|---
+Function     | foo        | arg1       | arg2       |...
+Return       | $argument
+End function |
+
+## Calling a function
 
 Keyword      | Argument 1 | Argument 2
 -------------|------------|---------
-Function     | foo        | argument
-Return       | $argument 
-End function |
+Set          | <variable> | =foo
+
 
     public void function_NoReturnValue() {
         ExecuteInstructionLineEvent e = new ExecuteInstructionLineEvent("foo");
