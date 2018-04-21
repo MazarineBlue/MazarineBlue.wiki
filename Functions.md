@@ -12,7 +12,7 @@ End function |
 
 A function can be called by using the function name as an keyword. 
 
-**Example 1**
+**Example 1**  
 Keyword   | Argument 1
 ----------|-----------
 foo       | bar
