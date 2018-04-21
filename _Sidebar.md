@@ -11,6 +11,8 @@
 * [[Writing scripts]]
 * [[Regular expressions]]
 
+**Getting started**
+
 **User guide (new)**
 * [[Data types]]
 * [[Functions]]
