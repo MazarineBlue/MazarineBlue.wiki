@@ -15,7 +15,7 @@
 * [[Data types]]
 * [[Expressions]]
 * [[Functions]]
-* [[Instructions and functions]]
+* [[Instructions]]
 * [[Variables]]
 
 **Programming Interface**
