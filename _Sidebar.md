@@ -16,7 +16,7 @@
 * [[Writing your first script]]
 * [[Conventions]]
 
-**User guide (new)**
+**User guide**
 * [[Data types]]
 * [[Functions]]
 * [[Instructions]]
