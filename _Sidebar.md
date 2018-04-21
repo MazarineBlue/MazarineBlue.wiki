@@ -15,6 +15,7 @@
 **User guide (new)**
 * [[Page01]]
 * [[Data types]]
+* [[Functions]]
 
 **Programming Interface**
 * [[Built-in API]]
