@@ -8,9 +8,10 @@ When the `Return` instruction is called, then the remainder of the function body
 Keyword      | Argument 1 | Argument 2 | Argument 3 |...
 -------------|------------|------------|------------|---
 Function     | foo        | arg1       | arg2       |...
-Return       | $argument
+Return       | $arg1
 End function |
 
+A function can be called 
 ## Calling a function
 
 Keyword      | Argument 1 | Argument 2
