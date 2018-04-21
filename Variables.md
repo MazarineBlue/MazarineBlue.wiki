@@ -9,6 +9,6 @@ First, the generic way of using a variable is by marking a name as an variable b
 The short format is `$variable_name` and the long format is `${variable name}`.
 MazarineBlue replaces the variable with the content before the instruction is called.
 Second, variables used without this format by instructions or algorithms.
-See for examples, the instruction [[evaluate expression|Built-in-API#evaluate-expression]] and [[Expressions]]. Finally, for those feeds that support it, variables can used with the events `GetVariableEvent` and `SetVariableEvent`
+See for examples, the instruction [[evaluate expression|Built-in-API#evaluate-expression]] and [[expressions|Data-types#expressions]]. Finally, for those feeds that support it, variables can used with the events `GetVariableEvent` and `SetVariableEvent`
 
 Variables can be set with the [[Set|Built-in-API#set]] instruction.
