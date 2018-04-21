@@ -6,7 +6,7 @@
 * [[Writing your first script (old)]]
 
 **User guide (old)**
-* [[Running MazarineBlue]]
+* [[Running MazarineBlue (old)]]
 * [[Writing scripts]]
 * [[Regular expressions]]
 
