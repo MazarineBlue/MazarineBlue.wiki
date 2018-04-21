@@ -16,6 +16,7 @@
 * [[Page01]]
 * [[Data types]]
 * [[Functions]]
+* [[Variables]]
 
 **Programming Interface**
 * [[Built-in API]]
