@@ -1,9 +1,9 @@
 [[Home|https://github.com/MazarineBlue/MazarineBlue/wiki/]]
 
 **Getting started (old)**
-* [[Introduction]]
-* [[Installation]]
-* [[Writing your first script]]
+* [[Introduction (old)]]
+* [[Installation (old)]]
+* [[Writing your first script (old)]]
 
 **User guide (old)**
 * [[Running MazarineBlue]]
@@ -11,9 +11,9 @@
 * [[Regular expressions]]
 
 **Getting started**
-* [[Introduction2]]
-* [[Installation2]]
-* [[Writing your first script2]]
+* [[Introduction]]
+* [[Installation]]
+* [[Writing your first script]]
 * [[Conventions]]
 
 **User guide (new)**
