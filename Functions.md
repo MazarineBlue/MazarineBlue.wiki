@@ -4,6 +4,8 @@ Within the scope of the function, the variables are accessible using the paramet
 A function can return a single value though the use of the `Return` instruction and an argument.
 When the `Return` instruction is called, then the remainder of the function body is skipped.
 
+A function can be called by using the function name as an keyword. 
+
 Keyword      | Argument 1  | Argument 2 | Argument 3 | ... 
 -------------|-------------|------------|------------|----
 Function     | foo         | arg1       | arg2       | ...
@@ -12,6 +14,5 @@ End function |             |            |            |
 |            |             |            |            |
 Set          | \<variable> | =foo       | bar        |
 
-A function can be called by using the function name as an keyword. 
 
 After this function call, the variable value will be "bar".
