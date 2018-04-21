@@ -11,7 +11,7 @@ First, the generic way of using a variable is by marking a name as an variable b
 The short format is `$variable_name` and the long format is `${variable name}`.
 MazarineBlue replaces the variable with the content before the instruction is called.
 Second, variables used without this format by instructions or algorithms.
-See for examples, [[Evaluate expression|Built-in-API#evaluate-expression]] and [[Expressions]].
+See for examples, the instruction [[evaluate expression|Built-in-API#evaluate-expression]] and [[Expressions]].
 
 
 ## Global/Local variables
