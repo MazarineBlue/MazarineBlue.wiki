@@ -7,8 +7,8 @@ Import library | org.mazarineblue.libraries.email
 **Example 1**  
 The following example will connect to a mail server, open inbox folder with a view on the last 5 messages, apply filter mails with a send date that lies within the range between 5 minutes in the past (inclusive) and now (exclusive) and sets the number of messages that match these criteria into a variable.
 
-Keyword                                       | Argument 1  | Argument 2              | Argument 3
-----------------------------------------------|-------------|-------------------------|-----------
+Keyword                                       | Argument 1  | Argument 2              | ...
+----------------------------------------------|-------------|-------------------------|-----
 Connect to imap server                        | \<username> | \<password>             | \<ip>
 Open mail folder                              | inbox       | -5                      |
 Filter messages with send date within range   | -5m         | now                     |
