@@ -11,4 +11,4 @@ MazarineBlue replaces the variable with the content before the instruction is ca
 Second, variables used without this format by instructions or algorithms.
 See for examples, the instruction [[evaluate expression|Built-in-API#evaluate-expression]] and [[expressions|Data-types#expression]]. Finally, for those feeds that support it, variables can used with the events `GetVariableEvent` and `SetVariableEvent`
 
-Variables can be set with the [[Set|Built-in-API#set]] instruction.
+Variables can be set with the [[set|Built-in-API#set]] and [[set global|Built-in-API#set]] instructions.
