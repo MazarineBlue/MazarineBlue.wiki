@@ -5,6 +5,15 @@ The Awaitility instructions have the namespace **org.mazarineblue.libraries.awai
 Import library | org.mazarineblue.libraries.awaitility
 ```
 
+*Example*
+The example blow will wait until the variable `a` is set to 5 or the timeout of 500ms is reached.
+
+Keyword | Argument 1         | Argument 2
+--------|--------------------|-----------
+Await   |                    |
+Timeout | 500ms              |
+Until   | Expression is true | a == 5
+
 # Instructions overview
 Instruction                     | Description
 --------------------------------|------------
