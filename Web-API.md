@@ -4,7 +4,26 @@ The fixtures instructions have the namespace **org.mazarineblue.libraries.web**.
 Import library | org.mazarineblue.libraries.web
 ```
 
+# Instructions overview
 # Instructions
+
+Instruction                                         | Description
+----------------------------------------------------|------------
+[Setup chrome](#setup-chrome)                       | Beginning of the setup block for Chrome
+[Start chrome](#start-chrome)                       | Starts the browser Chrome
+[Setup edge](#setup-edge)                           | Beginning of the setup block for Edge
+[Start edge](#start-edge)                           | Starts the browser Edge
+[Setup firefox](#setup-firefox)                     | Beginning of the setup block for FireFox
+[Start firefox](#start-firefox)                     | Starts the browser FireFox
+[Setup htmlunit](#setup-htmlunit)                   | Beginning of the setup block for HetmlUnit
+[Start htmlunit](#start-htmlunit)                   | Starts the browser HetmlUnit
+[Setup internet explorer](#setup-internet-explorer) | Beginning of the setup block for Chrome
+[Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
+[Setup opera](#setup-opera) | Beginning of the setup block for Opera
+[Start opera](#start-opera) | Starts the browser Opera
+[Setup phantomjs](#setup-phantomjs) | Beginning of the setup block for PhantomJS
+[Start phantomjs](#start-phantomjs) | Starts the browser PhantomJS
+
 ## Browser instructions
 ### Main
 #### Setup chrome
@@ -13,7 +32,7 @@ Setup chrome
 ```
 
 Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+After this call, the Chrome instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -41,7 +60,7 @@ Setup edge
 ```
 
 Beginning of the setup block for Edge.
-After this call the Edge instructions will be available.
+After this call, the Edge instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -69,7 +88,7 @@ Setup firefox
 ```
 
 Beginning of the setup block for FireFox.
-After this call the FireFox instructions will be available.
+After this call, the FireFox instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -82,7 +101,7 @@ Start firefox | <browser name> | <tab name>
 ```
 
 Starts the browser FireFox.
-After this call FireFox will be running.
+After this call, FireFox will be running.
 
 Subject    | Description
 -----------|------------
@@ -97,7 +116,7 @@ Setup htmlunit
 ```
 
 Beginning of the setup block for HtmlUnit.
-After this call the HtmlUnit instructions will be available.
+After this call, the HtmlUnit instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -125,7 +144,7 @@ Setup internet explorer
 ```
 
 Beginning of the setup block for Internet Explorer.
-After this call the Internet Explorer instructions will be available.
+After this call, the Internet Explorer instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -153,7 +172,7 @@ Setup opera
 ```
 
 Beginning of the setup block for Opera.
-After this call the Opera instructions will be available.
+After this call, the Opera instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -181,7 +200,7 @@ Setup phantomJS
 ```
 
 Beginning of the setup block for PhantomJS.
-After this call the PhantomJS instructions will be available.
+After this call, the PhantomJS instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
@@ -209,7 +228,7 @@ Setup safari
 ```
 
 Beginning of the setup block for Safari.
-After this call the Safari instructions will be available.
+After this call, the Safari instructions will be available and the main browser instructions will be unavailable.
 
 Subject    | Description
 -----------|------------
