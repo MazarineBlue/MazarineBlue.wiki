@@ -40,196 +40,196 @@ Error      | When Chrome is not available on the system.
 Setup edge
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for Edge.
+After this call the Edge instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When Edge is not available on the system.
 
 #### Start edge
 ```
 Start edge | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser Edge.
+After this call Edge will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When Edge is not available on the system.
 
 #### Setup firefox
 ```
 Setup firefox
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for FireFox.
+After this call the FireFox instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When FireFox is not available on the system.
 
 #### Start firefox
 ```
 Start firefox | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser FireFox.
+After this call FireFox will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When FireFox is not available on the system.
 
 #### Setup htmlunit
 ```
 Setup htmlunit
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for HtmlUnit.
+After this call the HtmlUnit instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When HtmlUnit is not available on the system.
 
 #### Start htmlunit
 ```
 Start htmlunit | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser HtmlUnit.
+After this call HtmlUnit will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When HtmlUnit is not available on the system.
 
 #### Setup internet explorer
 ```
 Setup internet explorer
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for Internet Explorer.
+After this call the Internet Explorer instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When Internet Explorer is not available on the system.
 
 #### Start internet explorer
 ```
 Start internet explorer | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser Internet Explorer.
+After this call Internet Explorer will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When Internet Explorer is not available on the system.
 
 #### Setup opera
 ```
 Setup opera
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for Opera.
+After this call the Opera instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When Opera is not available on the system.
 
 #### Start opera
 ```
 Start opera | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser Opera.
+After this call Opera will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When Opera is not available on the system.
 
-#### Setup phantomJS
+#### Setup phantomjs
 ```
 Setup phantomJS
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for PhantomJS.
+After this call the PhantomJS instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When PhantomJS is not available on the system.
 
 #### Start phantomJS
 ```
-Start phantomJS | <browser name> | <tab name>
+Start phantomjs | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser PhantomJS.
+After this call PhantomJS will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When PhantomJS is not available on the system.
 
 #### Setup safari
 ```
 Setup safari
 ```
 
-Beginning of the setup block for Chrome.
-After this call the Chrome instructions will be available.
+Beginning of the setup block for Safari.
+After this call the Safari instructions will be available.
 
 Subject    | Description
 -----------|------------
 Parameters | 0
-Error      | When Chrome is not available on the system.
+Error      | When Safari is not available on the system.
 
 #### Start safari
 ```
 Start safari | <browser name> | <tab name>
 ```
 
-Starts the browser Chrome.
-After this call Chrome will be running.
+Starts the browser Safari.
+After this call Safari will be running.
 
 Subject    | Description
 -----------|------------
 Parameters | 1-2
 1          | A unique identifier for the browser
 2          | When not specified the default tab name will be used.
-Error      | When Chrome is not available on the system.
+Error      | When Safari is not available on the system.
 
 #### Stop browser
 ### Chrome
