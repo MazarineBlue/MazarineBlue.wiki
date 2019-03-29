@@ -60,7 +60,6 @@ Instruction                           | Description
     @Keyword("Set Headless")
     @Keyword("Start firefox")
 
-
 ### HtmlUnit
     @Keyword("Start htmlunit")
 
@@ -83,5 +82,3 @@ Instruction                           | Description
     @Keyword("Set automatic profiling")
     @Keyword("Set use technology preview")
     @Keyword("Start safari")
-
-### 
