@@ -18,6 +18,7 @@
 * [[Email API]]
 * [[Fixtures API]]
 * [[Test API]]
+* [[Web API]]
 
 **Developers guide**
 * [[Architecture]]
