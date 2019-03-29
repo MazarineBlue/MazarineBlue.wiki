@@ -4,7 +4,7 @@ The fixtures instructions have the namespace **org.mazarineblue.libraries.web**.
 Import library | org.mazarineblue.libraries.web
 ```
 # Instructions overview
-
+## Start/stop browsers
 Instruction                                         | Description
 ----------------------------------------------------|------------
 [Run setup checker](#run-setup-checker)             | 
@@ -27,6 +27,8 @@ Instruction                                         | Description
 [Stop browser](#stop-browser)                       | Stops a started browser
 
 
+## xxxxxxxxxxxxxxxxx
+
 Instruction                           | Description
 --------------------------------------|------------
 [Webpage title](#webpage-title)       |
@@ -34,3 +36,52 @@ Instruction                           | Description
 [Open in new tab](#open-in-new-tab)   |
 [Switch to tab](#switch-to-tab)       |
 [Close tab](#close-tab)               |
+
+### Chrome setup
+    @Keyword("Add argument")
+    @Keyword("Add encoded extentions")
+    @Keyword("Add extentions")
+    @Keyword("Set accept insecure certs")
+    @Keyword("Set binary")
+    @Keyword("Set experimental option")
+    @Keyword("Set headless")
+    @Keyword("Start chrome")
+
+### Edge setup
+    @Keyword("Start edge")
+
+### Firefox setup
+    @Keyword("Add argument")
+    @Keyword("Add boolean preference")
+    @Keyword("Add integer preference")
+    @Keyword("Add preference")
+    @Keyword("Set accept insecure certs")
+    @Keyword("Set binary")
+    @Keyword("Set Headless")
+    @Keyword("Start firefox")
+
+
+### HtmlUnit
+    @Keyword("Start htmlunit")
+
+### Internet explorer
+    @Keyword("Start internet explorer")
+
+### Opera
+    @Keyword("Add argument")
+    @Keyword("Add encoded extentions")
+    @Keyword("Add extentions")
+    @Keyword("Set experimental option")
+    @Keyword("Set binary")
+    @Keyword("Start opera")
+
+### PhantomJS
+    @Keyword("Start PhantomJS")
+
+### Safari
+    @Keyword("Set automatic inspection")
+    @Keyword("Set automatic profiling")
+    @Keyword("Set use technology preview")
+    @Keyword("Start safari")
+
+### 
