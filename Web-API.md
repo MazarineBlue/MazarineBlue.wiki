@@ -5,7 +5,6 @@ Import library | org.mazarineblue.libraries.web
 ```
 
 # Instructions overview
-# Instructions
 
 Instruction                                         | Description
 ----------------------------------------------------|------------
@@ -24,6 +23,7 @@ Instruction                                         | Description
 [Setup phantomjs](#setup-phantomjs) | Beginning of the setup block for PhantomJS
 [Start phantomjs](#start-phantomjs) | Starts the browser PhantomJS
 
+# Instructions
 ## Browser instructions
 ### Main
 #### Setup chrome
@@ -32,7 +32,7 @@ Setup chrome
 ```
 
 Beginning of the setup block for Chrome.
-After this call, the Chrome instructions will be available and the main browser instructions will be unavailable.
+After this call, the Chrome instructions will be available and the main browser instructions will be unavailable except for `Start chrome`.
 
 Subject    | Description
 -----------|------------
@@ -60,7 +60,7 @@ Setup edge
 ```
 
 Beginning of the setup block for Edge.
-After this call, the Edge instructions will be available and the main browser instructions will be unavailable.
+After this call, the Edge instructions will be available and the main browser instructions will be unavailable except for `Start edge`.
 
 Subject    | Description
 -----------|------------
@@ -88,7 +88,7 @@ Setup firefox
 ```
 
 Beginning of the setup block for FireFox.
-After this call, the FireFox instructions will be available and the main browser instructions will be unavailable.
+After this call, the FireFox instructions will be available and the main browser instructions will be unavailable except for `Start firefox`.
 
 Subject    | Description
 -----------|------------
@@ -116,7 +116,7 @@ Setup htmlunit
 ```
 
 Beginning of the setup block for HtmlUnit.
-After this call, the HtmlUnit instructions will be available and the main browser instructions will be unavailable.
+After this call, the HtmlUnit instructions will be available and the main browser instructions will be unavailable except for `Start htmlunit`.
 
 Subject    | Description
 -----------|------------
@@ -144,7 +144,7 @@ Setup internet explorer
 ```
 
 Beginning of the setup block for Internet Explorer.
-After this call, the Internet Explorer instructions will be available and the main browser instructions will be unavailable.
+After this call, the Internet Explorer instructions will be available and the main browser instructions will be unavailable except for `Start explorer`.
 
 Subject    | Description
 -----------|------------
@@ -172,7 +172,7 @@ Setup opera
 ```
 
 Beginning of the setup block for Opera.
-After this call, the Opera instructions will be available and the main browser instructions will be unavailable.
+After this call, the Opera instructions will be available and the main browser instructions will be unavailable except for `Start opera`.
 
 Subject    | Description
 -----------|------------
@@ -200,7 +200,7 @@ Setup phantomJS
 ```
 
 Beginning of the setup block for PhantomJS.
-After this call, the PhantomJS instructions will be available and the main browser instructions will be unavailable.
+After this call, the PhantomJS instructions will be available and the main browser instructions will be unavailable except for `Start phantomjs`.
 
 Subject    | Description
 -----------|------------
@@ -228,7 +228,7 @@ Setup safari
 ```
 
 Beginning of the setup block for Safari.
-After this call, the Safari instructions will be available and the main browser instructions will be unavailable.
+After this call, the Safari instructions will be available and the main browser instructions will be unavailable except for `Start safari`.
 
 Subject    | Description
 -----------|------------
