@@ -331,9 +331,52 @@ Parameters | 1+
 ...        | The remaining paths
 
 #### Set accept insecure certs
+```
+Set accept insecure certs | <boolean>
+```
+
+Sets Chrome to accept insecure certifications.
+
+Subject    | Description
+-----------|------------
+Parameters | 1
+1          | True if Chrome must accept insecure certifications
+
 #### Set binary
+```
+Set accept insecure certs | <path>
+```
+
+Sets the path to the Chrome executable.
+
+Subject    | Description
+-----------|------------
+Parameters | 1
+1          | The path to the Chrome executable
+
 #### Set experimental option
+```
+Set experimental option | <key> | <value>
+```
+Sets an experimental option. 
+
+Subject    | Description
+-----------|------------
+Parameters | 2
+1          | The name of the option
+2          | The value of the option
+
 #### Set headless
+```
+Set headless | <boolean>
+```
+Sets Chrome to run without a GUI.
+
+Subject    | Description
+-----------|------------
+Parameters | 1
+1          | True of Chrome must run wihtout a GUI
+
 #### Set capability
 #### Set platform
 #### Set capability
