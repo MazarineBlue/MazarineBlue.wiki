@@ -280,13 +280,14 @@ Error      | If you try to stop the current browser and there are multiple brows
 Error      | If the browser does not exist
 
 ### Chrome
-
-    @Keyword("Add argument")
-    @Keyword("Add encoded extentions")
-    @Keyword("Add extentions")
-    @Keyword("Set accept insecure certs")
-    @Keyword("Set binary")
-    @Keyword("Set experimental option")
-    @Keyword("Set headless")
-    @Keyword("Set capability")
-    @Keyword("Set platform")
+#### Add argument
+#### Add encoded extentions
+#### Add extentions
+#### Set accept insecure certs
+#### Set binary
+#### Set experimental option
+#### Set headless
+#### Set capability
+#### Set platform
+#### Set capability
+#### Set platform
