@@ -34,7 +34,7 @@ Instruction                                             | Description
 [Add extensions](#add-extensions)                       | Add extensions to install on browser setup
 [Set accept insecure certs](#set-accept-insecure-certs) |
 [Set binary](#set-binary)                               |
-[Set experimental option](#set-experimantal-option)     |
+[Set experimental option](#set-experimental-option)     |
 [Set headless](#set-headless)                           |
 [Set capability](#set-capability)                       |
 [Set platform](#set-platform)                           |
