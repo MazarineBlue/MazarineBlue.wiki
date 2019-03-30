@@ -22,8 +22,8 @@ Instruction                                         | Description
 [Start opera](#start-opera)                         | Starts the browser Opera
 [Setup phantomjs](#setup-phantomjs)                 | Beginning of the setup block for PhantomJS
 [Start phantomjs](#start-phantomjs)                 | Starts the browser PhantomJS
-[Switch browser](#switch-browser)                   | Switches the focus to the specified browser
-[Close browser](#close-browser)                     |
+[Switch browser](#switch-browser)                   | Switches the focus to a browser
+[Close browser](#close-browser)                     | Stops a browser
 
 # Instructions
 ## Browser instructions
@@ -277,7 +277,7 @@ Subject    | Description
 Parameters | 1
 1          | The identifier for the specified browser to switch the focus to.
 Error      | If you try to stop the current browser and there are multiple browsers running.
-Error      | If the browser does not exists
+Error      | If the browser does not exist
 
 ### Chrome
 
