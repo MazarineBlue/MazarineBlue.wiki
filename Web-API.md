@@ -14,8 +14,8 @@ Instruction                                         | Description
 [Start edge](#start-edge)                           | Starts the browser Edge
 [Setup firefox](#setup-firefox)                     | Beginning of the setup block for FireFox
 [Start firefox](#start-firefox)                     | Starts the browser FireFox
-[Setup htmlunit](#setup-htmlunit)                   | Beginning of the setup block for HetmlUnit
-[Start htmlunit](#start-htmlunit)                   | Starts the browser HetmlUnit
+[Setup htmlunit](#setup-htmlunit)                   | Beginning of the setup block for HtmlUnit
+[Start htmlunit](#start-htmlunit)                   | Starts the browser HtmlUnit
 [Setup internet explorer](#setup-internet-explorer) | Beginning of the setup block for Chrome
 [Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
 [Setup opera](#setup-opera)                         | Beginning of the setup block for Opera
