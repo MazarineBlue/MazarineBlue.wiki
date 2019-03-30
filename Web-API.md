@@ -18,10 +18,12 @@ Instruction                                         | Description
 [Start htmlunit](#start-htmlunit)                   | Starts the browser HetmlUnit
 [Setup internet explorer](#setup-internet-explorer) | Beginning of the setup block for Chrome
 [Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
-[Setup opera](#setup-opera) | Beginning of the setup block for Opera
-[Start opera](#start-opera) | Starts the browser Opera
-[Setup phantomjs](#setup-phantomjs) | Beginning of the setup block for PhantomJS
-[Start phantomjs](#start-phantomjs) | Starts the browser PhantomJS
+[Setup opera](#setup-opera)                         | Beginning of the setup block for Opera
+[Start opera](#start-opera)                         | Starts the browser Opera
+[Setup phantomjs](#setup-phantomjs)                 | Beginning of the setup block for PhantomJS
+[Start phantomjs](#start-phantomjs)                 | Starts the browser PhantomJS
+[Switch browser](#switch-browser)                   | Switches the focus to the specified browser
+[Close browser](#close-browser)                     |
 
 # Instructions
 ## Browser instructions
@@ -250,5 +252,41 @@ Parameters | 1-2
 2          | When not specified the default tab name will be used.
 Error      | When Safari is not available on the system.
 
+#### Switch browser
+```
+Switch browser | <name>
+```
+
+Switches the focus to the specified browser.
+
+Subject    | Description
+-----------|------------
+Parameters | 1
+1          | The identifier for the specified browser to switch the focus to.
+Error      | If the browser does not exists
+
 #### Stop browser
+```
+Stop browser | <name>
+```
+
+Stops the specified browser.
+
+Subject    | Description
+-----------|------------
+Parameters | 1
+1          | The identifier for the specified browser to switch the focus to.
+Error      | If you try to stop the current browser and there are multiple browsers running.
+Error      | If the browser does not exists
+
 ### Chrome
+
+    @Keyword("Add argument")
+    @Keyword("Add encoded extentions")
+    @Keyword("Add extentions")
+    @Keyword("Set accept insecure certs")
+    @Keyword("Set binary")
+    @Keyword("Set experimental option")
+    @Keyword("Set headless")
+    @Keyword("Set capability")
+    @Keyword("Set platform")
