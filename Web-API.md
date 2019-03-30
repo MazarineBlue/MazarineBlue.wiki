@@ -13,14 +13,14 @@ Instruction                                         | Description
 [Setup edge](#setup-edge)                           | Beginning of the setup block for Edge
 [Setup firefox](#setup-firefox)                     | Beginning of the setup block for FireFox
 [Setup htmlunit](#setup-htmlunit)                   | Beginning of the setup block for HtmlUnit
-[Setup internet explorer](#setup-internet-explorer) | Beginning of the setup block for Chrome
+[Setup internet explorer](#setup-internet-explorer) | Beginning of the setup block for Internet Explorer
 [Setup opera](#setup-opera)                         | Beginning of the setup block for Opera
 [Setup phantomjs](#setup-phantomjs)                 | Beginning of the setup block for PhantomJS
 [Start chrome](#start-chrome)                       | Starts the browser Chrome
 [Start edge](#start-edge)                           | Starts the browser Edge
 [Start firefox](#start-firefox)                     | Starts the browser FireFox
 [Start htmlunit](#start-htmlunit)                   | Starts the browser HtmlUnit
-[Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
+[Start internet explorer](#start-internet-explorer) | Starts the browser Internet Explorer
 [Start opera](#start-opera)                         | Starts the browser Opera
 [Start phantomjs](#start-phantomjs)                 | Starts the browser PhantomJS
 [Stop browser](#stop-browser)                       | Stops a browser
@@ -48,7 +48,7 @@ Setup chrome
 ```
 
 Beginning of the setup block for Chrome.
-After this call, the Chrome instructions will be available and the main browser instructions will be unavailable except for `Start chrome`.
+After this call, the [Chrome instructions](chrome) will be available and the main browser instructions will be unavailable except for `Start chrome`.
 
 Subject    | Description
 -----------|------------
@@ -61,7 +61,7 @@ Start chrome | <browser name> | <tab name>
 ```
 
 Starts the browser Chrome.
-After this call Chrome will be running.
+After this call, Chrome will be running.
 
 Subject    | Description
 -----------|------------
@@ -76,7 +76,7 @@ Setup edge
 ```
 
 Beginning of the setup block for Edge.
-After this call, the Edge instructions will be available and the main browser instructions will be unavailable except for `Start edge`.
+After this call, the [Edge instructions](#edge) will be available and the main browser instructions will be unavailable except for `Start edge`.
 
 Subject    | Description
 -----------|------------
@@ -89,7 +89,7 @@ Start edge | <browser name> | <tab name>
 ```
 
 Starts the browser Edge.
-After this call Edge will be running.
+After this call, Edge will be running.
 
 Subject    | Description
 -----------|------------
@@ -104,7 +104,7 @@ Setup firefox
 ```
 
 Beginning of the setup block for FireFox.
-After this call, the FireFox instructions will be available and the main browser instructions will be unavailable except for `Start firefox`.
+After this call, the [FireFox instructions](#firefox) will be available and the main browser instructions will be unavailable except for `Start firefox`.
 
 Subject    | Description
 -----------|------------
@@ -132,7 +132,7 @@ Setup htmlunit
 ```
 
 Beginning of the setup block for HtmlUnit.
-After this call, the HtmlUnit instructions will be available and the main browser instructions will be unavailable except for `Start htmlunit`.
+After this call, the [HtmlUnit instructions](#htmlunit) will be available and the main browser instructions will be unavailable except for `Start htmlunit`.
 
 Subject    | Description
 -----------|------------
@@ -145,7 +145,7 @@ Start htmlunit | <browser name> | <tab name>
 ```
 
 Starts the browser HtmlUnit.
-After this call HtmlUnit will be running.
+After this call, HtmlUnit will be running.
 
 Subject    | Description
 -----------|------------
@@ -160,7 +160,7 @@ Setup internet explorer
 ```
 
 Beginning of the setup block for Internet Explorer.
-After this call, the Internet Explorer instructions will be available and the main browser instructions will be unavailable except for `Start explorer`.
+After this call, the [Internet Explorer instructions](#internet-explorer) will be available and the main browser instructions will be unavailable except for `Start explorer`.
 
 Subject    | Description
 -----------|------------
@@ -173,7 +173,7 @@ Start internet explorer | <browser name> | <tab name>
 ```
 
 Starts the browser Internet Explorer.
-After this call Internet Explorer will be running.
+After this call, Internet Explorer will be running.
 
 Subject    | Description
 -----------|------------
@@ -188,7 +188,7 @@ Setup opera
 ```
 
 Beginning of the setup block for Opera.
-After this call, the Opera instructions will be available and the main browser instructions will be unavailable except for `Start opera`.
+After this call, the [Opera instructions](#opera-instructions) will be available and the main browser instructions will be unavailable except for `Start opera`.
 
 Subject    | Description
 -----------|------------
@@ -201,7 +201,7 @@ Start opera | <browser name> | <tab name>
 ```
 
 Starts the browser Opera.
-After this call Opera will be running.
+After this call, Opera will be running.
 
 Subject    | Description
 -----------|------------
@@ -216,7 +216,7 @@ Setup phantomJS
 ```
 
 Beginning of the setup block for PhantomJS.
-After this call, the PhantomJS instructions will be available and the main browser instructions will be unavailable except for `Start phantomjs`.
+After this call, the [PhantomJS instructions](#phantomjs) will be available and the main browser instructions will be unavailable except for `Start phantomjs`.
 
 Subject    | Description
 -----------|------------
@@ -229,7 +229,7 @@ Start phantomjs | <browser name> | <tab name>
 ```
 
 Starts the browser PhantomJS.
-After this call PhantomJS will be running.
+After this call, PhantomJS will be running.
 
 Subject    | Description
 -----------|------------
@@ -244,7 +244,7 @@ Setup safari
 ```
 
 Beginning of the setup block for Safari.
-After this call, the Safari instructions will be available and the main browser instructions will be unavailable except for `Start safari`.
+After this call, the [Safari instructions](#safari) will be available and the main browser instructions will be unavailable except for `Start safari`.
 
 Subject    | Description
 -----------|------------
@@ -257,7 +257,7 @@ Start safari | <browser name> | <tab name>
 ```
 
 Starts the browser Safari.
-After this call Safari will be running.
+After this call, Safari will be running.
 
 Subject    | Description
 -----------|------------
