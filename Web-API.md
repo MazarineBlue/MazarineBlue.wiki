@@ -32,10 +32,10 @@ Instruction                                             | Description
 [Add arguments](#add-arguments)                         | Adds argument to use when starting the browser
 [Add encoded extensions](#add-encoded-extensions)       | Adds base64 encoded data of the extension to install on browser setup
 [Add extensions](#add-extensions)                       | Add extensions to install on browser setup
-[Set accept insecure certs](#set-accept-insecure-certs) |
-[Set binary](#set-binary)                               |
-[Set experimental option](#set-experimental-option)     |
-[Set headless](#set-headless)                           |
+[Set accept insecure certs](#set-accept-insecure-certs) | Sets Chrome to accept insecure certifications
+[Set binary](#set-binary)                               | Sets the path to the Chrome executable
+[Set experimental option](#set-experimental-option)     | Sets an experimental option
+[Set headless](#set-headless)                           | Sets Chrome to run without a GUI.
 [Set capability](#set-capability)                       |
 [Set platform](#set-platform)                           |
 
