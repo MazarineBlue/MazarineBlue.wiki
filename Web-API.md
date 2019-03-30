@@ -5,7 +5,8 @@ Import library | org.mazarineblue.libraries.web
 ```
 
 # Instructions overview
-
+## Browsers
+### Generic
 Instruction                                         | Description
 ----------------------------------------------------|------------
 [Close browser](#close-browser)                     | Stops a browser
@@ -24,6 +25,19 @@ Instruction                                         | Description
 [Start opera](#start-opera)                         | Starts the browser Opera
 [Start phantomjs](#start-phantomjs)                 | Starts the browser PhantomJS
 [Switch browser](#switch-browser)                   | Switches the focus to a browser
+
+### Chrome setup
+Instruction                                             | Description
+--------------------------------------------------------|------------
+[Add arguments](#add-arguments)                         | Adds argument to use when starting the browser
+[Add encoded extensions](#add-encoded extensions)       | Adds base64 encoded data of the extension to install on browser setup
+[Add extensions](#add-extensions)                       | Add extensions to install on browser setup
+[Set accept insecure certs](#set-accept-insecure-certs) |
+[Set binary](#set-binary)                               |
+[Set experimental option](#set-experimantal option)     |
+[Set headless](#set-headless)                           |
+[Set capability](#set-capability)                       |
+[Set platform](#set-platform)                           |
 
 # Instructions
 ## Browser instructions
@@ -269,7 +283,6 @@ Error      | If the browser does not exists
 ```
 Stop browser | <name>
 ```
-
 Stops the specified browser.
 
 Subject    | Description
@@ -280,9 +293,43 @@ Error      | If you try to stop the current browser and there are multiple brows
 Error      | If the browser does not exist
 
 ### Chrome
-#### Add argument
+#### Add arguments
+```
+Add arguments | arg1 | ...
+```
+Adds arguments to use when starting the browser.
+
+Subject    | Description
+-----------|------------
+Parameters | 1+
+1          | The first argument
+...        | The remaining arguments
+
 #### Add encoded extensions
+```
+Add encoded extensions | extension1 | ...
+```
+Adds base64 encoded data of the extension to install on browser setup.
+
+Subject    | Description
+-----------|------------
+Parameters | 1+
+1          | The first base64 encoded data
+...        | The remaining base64 encoded data
+
 #### Add extensions
+```
+Add extensions | path1 | ...
+```
+Add extensions to install on browser setup.
+Each path should specify a packed Chrome extension (CRX file).
+
+Subject    | Description
+-----------|------------
+Parameters | 1+
+1          | The first path
+...        | The remaining paths
+
 #### Set accept insecure certs
 #### Set binary
 #### Set experimental option
