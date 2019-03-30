@@ -375,7 +375,7 @@ Sets Chrome to run without a GUI.
 Subject    | Description
 -----------|------------
 Parameters | 1
-1          | True of Chrome must run wihtout a GUI
+1          | True of Chrome must run without a GUI
 
 #### Set capability
 #### Set platform
