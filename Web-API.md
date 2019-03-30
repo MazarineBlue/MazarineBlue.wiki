@@ -9,7 +9,6 @@ Import library | org.mazarineblue.libraries.web
 ### Generic
 Instruction                                         | Description
 ----------------------------------------------------|------------
-[Close browser](#close-browser)                     | Stops a browser
 [Setup chrome](#setup-chrome)                       | Beginning of the setup block for Chrome
 [Setup edge](#setup-edge)                           | Beginning of the setup block for Edge
 [Setup firefox](#setup-firefox)                     | Beginning of the setup block for FireFox
@@ -24,6 +23,7 @@ Instruction                                         | Description
 [Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
 [Start opera](#start-opera)                         | Starts the browser Opera
 [Start phantomjs](#start-phantomjs)                 | Starts the browser PhantomJS
+[Stop browser](#stop-browser)                       | Stops a browser
 [Switch browser](#switch-browser)                   | Switches the focus to a browser
 
 ### Chrome setup
