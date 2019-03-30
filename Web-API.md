@@ -281,8 +281,8 @@ Error      | If the browser does not exist
 
 ### Chrome
 #### Add argument
-#### Add encoded extentions
-#### Add extentions
+#### Add encoded extensions
+#### Add extensions
 #### Set accept insecure certs
 #### Set binary
 #### Set experimental option
