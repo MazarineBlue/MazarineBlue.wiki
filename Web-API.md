@@ -35,7 +35,7 @@ Instruction                                             | Description
 [Set accept insecure certs](#set-accept-insecure-certs) | Sets Chrome to accept insecure certifications
 [Set binary](#set-binary)                               | Sets the path to the Chrome executable
 [Set experimental option](#set-experimental-option)     | Sets an experimental option
-[Set headless](#set-headless)                           | Sets Chrome to run without a GUI.
+[Set headless](#set-headless)                           | Sets Chrome to run without a GUI
 [Set capability](#set-capability)                       |
 [Set platform](#set-platform)                           |
 
