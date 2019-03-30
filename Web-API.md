@@ -30,7 +30,7 @@ Instruction                                         | Description
 Instruction                                             | Description
 --------------------------------------------------------|------------
 [Add arguments](#add-arguments)                         | Adds argument to use when starting the browser
-[Add encoded extensions](#add-encoded extensions)       | Adds base64 encoded data of the extension to install on browser setup
+[Add encoded extensions](#add-encoded-extensions)       | Adds base64 encoded data of the extension to install on browser setup
 [Add extensions](#add-extensions)                       | Add extensions to install on browser setup
 [Set accept insecure certs](#set-accept-insecure-certs) |
 [Set binary](#set-binary)                               |
