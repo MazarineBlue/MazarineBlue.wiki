@@ -8,22 +8,22 @@ Import library | org.mazarineblue.libraries.web
 
 Instruction                                         | Description
 ----------------------------------------------------|------------
+[Close browser](#close-browser)                     | Stops a browser
 [Setup chrome](#setup-chrome)                       | Beginning of the setup block for Chrome
-[Start chrome](#start-chrome)                       | Starts the browser Chrome
 [Setup edge](#setup-edge)                           | Beginning of the setup block for Edge
-[Start edge](#start-edge)                           | Starts the browser Edge
 [Setup firefox](#setup-firefox)                     | Beginning of the setup block for FireFox
-[Start firefox](#start-firefox)                     | Starts the browser FireFox
 [Setup htmlunit](#setup-htmlunit)                   | Beginning of the setup block for HtmlUnit
-[Start htmlunit](#start-htmlunit)                   | Starts the browser HtmlUnit
 [Setup internet explorer](#setup-internet-explorer) | Beginning of the setup block for Chrome
-[Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
 [Setup opera](#setup-opera)                         | Beginning of the setup block for Opera
-[Start opera](#start-opera)                         | Starts the browser Opera
 [Setup phantomjs](#setup-phantomjs)                 | Beginning of the setup block for PhantomJS
+[Start chrome](#start-chrome)                       | Starts the browser Chrome
+[Start edge](#start-edge)                           | Starts the browser Edge
+[Start firefox](#start-firefox)                     | Starts the browser FireFox
+[Start htmlunit](#start-htmlunit)                   | Starts the browser HtmlUnit
+[Start internet explorer](#start-internet-explorer) | Starts the browser Chrome
+[Start opera](#start-opera)                         | Starts the browser Opera
 [Start phantomjs](#start-phantomjs)                 | Starts the browser PhantomJS
 [Switch browser](#switch-browser)                   | Switches the focus to a browser
-[Close browser](#close-browser)                     | Stops a browser
 
 # Instructions
 ## Browser instructions
