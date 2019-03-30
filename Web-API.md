@@ -64,7 +64,7 @@ Setup chrome
 ```
 
 Beginning of the setup block for Chrome.
-After this call, the [Chrome instructions](chrome) will be available and the generic browser instructions will be unavailable except for `Start chrome`.
+After this call, the [Chrome instructions](#chrome) will be available and the generic browser instructions.
 
 Subject    | Description
 -----------|------------
@@ -77,7 +77,7 @@ Start chrome | <browser name> | <tab name>
 ```
 
 Starts the browser Chrome.
-After this call, Chrome will be running, the [Chrome instructions](chrome) will be unavailable and the generic browser instructions will be unavailable except for `Start chrome`.
+After this call, Chrome will be running, the [Chrome instructions](#chrome) will be unavailable and the generic browser instructions will be available.
 
 Subject    | Description
 -----------|------------
@@ -92,7 +92,7 @@ Setup edge
 ```
 
 Beginning of the setup block for Edge.
-After this call, the [Edge instructions](#edge) will be available and the generic browser instructions will be unavailable except for `Start edge`.
+After this call, the [Edge instructions](#edge) will be available and the generic browser instructions.
 
 Subject    | Description
 -----------|------------
@@ -105,7 +105,7 @@ Start edge | <browser name> | <tab name>
 ```
 
 Starts the browser Edge.
-After this call, Edge will be running.
+After this call, Edge will be running, the [Edge instructions](#edge) will be unavailable and the generic browser instructions will be available.
 
 Subject    | Description
 -----------|------------
@@ -120,7 +120,7 @@ Setup firefox
 ```
 
 Beginning of the setup block for FireFox.
-After this call, the [FireFox instructions](#firefox) will be available and the generic browser instructions will be unavailable except for `Start firefox`.
+After this call, the [FireFox instructions](#firefox) will be available and the generic browser instructions.
 
 Subject    | Description
 -----------|------------
@@ -133,7 +133,7 @@ Start firefox | <browser name> | <tab name>
 ```
 
 Starts the browser FireFox.
-After this call, FireFox will be running.
+After this call, FireFox will be running, the [Firefox instructions](#firefox) will be unavailable and the generic browser instructions will be available.
 
 Subject    | Description
 -----------|------------
@@ -148,7 +148,7 @@ Setup htmlunit
 ```
 
 Beginning of the setup block for HtmlUnit.
-After this call, the [HtmlUnit instructions](#htmlunit) will be available and the generic browser instructions will be unavailable except for `Start htmlunit`.
+After this call, the [HtmlUnit instructions](#htmlunit) will be available and the generic browser instructions.
 
 Subject    | Description
 -----------|------------
