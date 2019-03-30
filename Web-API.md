@@ -6,9 +6,12 @@ Import library | org.mazarineblue.libraries.web
 
 # Instructions overview
 ## Browsers
+The browser instructions set exist out of an [generic] instructions and an amount of setup instruction sets. Only one set of instructions will be available at a time.
+
 ### Generic
 Instruction                                         | Description
 ----------------------------------------------------|------------
+[Browser count](#browser-count)                     | Gets the number of running browsers
 [Setup chrome](#setup-chrome)                       | Beginning of the setup block for Chrome
 [Setup edge](#setup-edge)                           | Beginning of the setup block for Edge
 [Setup firefox](#setup-firefox)                     | Beginning of the setup block for FireFox
@@ -32,23 +35,36 @@ Instruction                                             | Description
 [Add arguments](#add-arguments)                         | Adds argument to use when starting the browser
 [Add encoded extensions](#add-encoded-extensions)       | Adds base64 encoded data of the extension to install on browser setup
 [Add extensions](#add-extensions)                       | Add extensions to install on browser setup
+[Browser count](#browser-count)                         | Gets the number of running browsers
 [Set accept insecure certs](#set-accept-insecure-certs) | Sets Chrome to accept insecure certifications
 [Set binary](#set-binary)                               | Sets the path to the Chrome executable
 [Set experimental option](#set-experimental-option)     | Sets an experimental option
 [Set headless](#set-headless)                           | Sets Chrome to run without a GUI
 [Set capability](#set-capability)                       |
 [Set platform](#set-platform)                           |
+[Start chrome](#start-chrome)                           | Starts the browser Chrome
 
 # Instructions
 ## Browser instructions
-### Main
+### Generic
+#### Browser count
+```
+Browser count
+```
+
+Gets the number of running browsers.
+
+Subject    | Description
+-----------|------------
+Parameters | 0
+
 #### Setup chrome
 ```
 Setup chrome
 ```
 
 Beginning of the setup block for Chrome.
-After this call, the [Chrome instructions](chrome) will be available and the main browser instructions will be unavailable except for `Start chrome`.
+After this call, the [Chrome instructions](chrome) will be available and the generic browser instructions will be unavailable except for `Start chrome`.
 
 Subject    | Description
 -----------|------------
@@ -61,7 +77,7 @@ Start chrome | <browser name> | <tab name>
 ```
 
 Starts the browser Chrome.
-After this call, Chrome will be running.
+After this call, Chrome will be running, the [Chrome instructions](chrome) will be unavailable and the generic browser instructions will be unavailable except for `Start chrome`.
 
 Subject    | Description
 -----------|------------
@@ -76,7 +92,7 @@ Setup edge
 ```
 
 Beginning of the setup block for Edge.
-After this call, the [Edge instructions](#edge) will be available and the main browser instructions will be unavailable except for `Start edge`.
+After this call, the [Edge instructions](#edge) will be available and the generic browser instructions will be unavailable except for `Start edge`.
 
 Subject    | Description
 -----------|------------
@@ -104,7 +120,7 @@ Setup firefox
 ```
 
 Beginning of the setup block for FireFox.
-After this call, the [FireFox instructions](#firefox) will be available and the main browser instructions will be unavailable except for `Start firefox`.
+After this call, the [FireFox instructions](#firefox) will be available and the generic browser instructions will be unavailable except for `Start firefox`.
 
 Subject    | Description
 -----------|------------
@@ -132,7 +148,7 @@ Setup htmlunit
 ```
 
 Beginning of the setup block for HtmlUnit.
-After this call, the [HtmlUnit instructions](#htmlunit) will be available and the main browser instructions will be unavailable except for `Start htmlunit`.
+After this call, the [HtmlUnit instructions](#htmlunit) will be available and the generic browser instructions will be unavailable except for `Start htmlunit`.
 
 Subject    | Description
 -----------|------------
@@ -160,7 +176,7 @@ Setup internet explorer
 ```
 
 Beginning of the setup block for Internet Explorer.
-After this call, the [Internet Explorer instructions](#internet-explorer) will be available and the main browser instructions will be unavailable except for `Start explorer`.
+After this call, the [Internet Explorer instructions](#internet-explorer) will be available and the generic browser instructions will be unavailable except for `Start explorer`.
 
 Subject    | Description
 -----------|------------
@@ -188,7 +204,7 @@ Setup opera
 ```
 
 Beginning of the setup block for Opera.
-After this call, the [Opera instructions](#opera-instructions) will be available and the main browser instructions will be unavailable except for `Start opera`.
+After this call, the [Opera instructions](#opera-instructions) will be available and the generic browser instructions will be unavailable except for `Start opera`.
 
 Subject    | Description
 -----------|------------
@@ -216,7 +232,7 @@ Setup phantomJS
 ```
 
 Beginning of the setup block for PhantomJS.
-After this call, the [PhantomJS instructions](#phantomjs) will be available and the main browser instructions will be unavailable except for `Start phantomjs`.
+After this call, the [PhantomJS instructions](#phantomjs) will be available and the generic browser instructions will be unavailable except for `Start phantomjs`.
 
 Subject    | Description
 -----------|------------
@@ -244,7 +260,7 @@ Setup safari
 ```
 
 Beginning of the setup block for Safari.
-After this call, the [Safari instructions](#safari) will be available and the main browser instructions will be unavailable except for `Start safari`.
+After this call, the [Safari instructions](#safari) will be available and the generic browser instructions will be unavailable except for `Start safari`.
 
 Subject    | Description
 -----------|------------
